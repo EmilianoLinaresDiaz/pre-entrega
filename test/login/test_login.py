@@ -10,3 +10,4 @@ def test_login_validation(login_in_driver):
 
     except Exception as e:
         print(f"Error en test_login: {e}")
+        raise
