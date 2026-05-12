@@ -15,7 +15,7 @@ El objetivo del proyecto es aprender a automatizar distintas pruebas funcionales
 
 ## Instalación
 
-`git clone https:....`
+`git clone https://github.com/EmilianoLinaresDiaz/pre-entrega.git`
 
 
 ## Instalación dependencias
